@@ -1,0 +1,71 @@
+# =========================
+# Android Studio / Gradle
+# =========================
+.gradle/
+**/build/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local configuration file (SDK path, etc.)
+local.properties
+
+# =========================
+# IntelliJ / Android Studio
+# =========================
+*.iml
+.idea/
+.idea_modules/
+*.iws
+*.ipr
+*.iml
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+*.log
+
+# =========================
+# Keystore files (VERY IMPORTANT)
+# =========================
+*.jks
+*.keystore
+
+# =========================
+# Firebase / secrets (if used)
+# =========================
+google-services.json
+.env
+.env.*
+
+# Keep example env file
+!.env.example
+
+# =========================
+# Crashlytics / Fabric
+# =========================
+com_crashlytics_export_strings.xml
+
+# =========================
+# Kotlin / Java
+# =========================
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# =========================
+# Proguard
+# =========================
+proguard/
