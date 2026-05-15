@@ -75,11 +75,3 @@ Grama-Sanjeevini/
 
 The app uses a mock repository by default, so Firebase setup is not required to run it.
 
-## Firebase Upgrade Path
-
-To use Firestore instead of mock data:
-
-1. Create a Firebase Android app for package `com.example.gramasanjeevini`.
-2. Add `google-services.json` to `app/`.
-3. Add the Google Services plugin and Firebase Firestore dependency.
-4. Replace `MockPharmacyRepository()` in `MainActivity.kt` with a Firestore-backed implementation of `PharmacyRepository`.
